@@ -1,0 +1,5 @@
+var name, age
+input name
+input age
+print name
+print age + 1

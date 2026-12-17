@@ -1,0 +1,7 @@
+var total, difference, ratio, remainder
+total = 12 + 3 * 4
+difference = total - 5
+ratio = difference / 2
+remainder = total % 5
+print total
+print ratio + remainder

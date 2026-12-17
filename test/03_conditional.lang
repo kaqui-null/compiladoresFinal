@@ -1,0 +1,7 @@
+var score
+score = 8
+if score then {
+    print score
+} else {
+    print 0
+}
